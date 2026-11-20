@@ -1,0 +1,9 @@
+datasets/brown_corpus_10k.txt
+datasets/imdb_2k.csv
+datasets/negative_words.txt
+datasets/positive_words.txt
+datasets/simlex999/SimLex-999.txt
+datasets/stsb/test.csv
+datasets/stsb/train.csv
+datasets/stsb/validation.csv
+datasets/wordsim353/combined.csv
